@@ -10,22 +10,22 @@ Tugas tekweb lanjut, kita membuat from login atau sistem login dan validasinya d
 ![3](https://user-images.githubusercontent.com/62319020/86528919-d55ad500-bed6-11ea-90ee-de38c7ae0a44.png)
 
 4. Jika sudah kita buka kode editor disini saya menggunakan visual studio code, selanjutnya kita pilih **file->open file->nama foldernya(sistem-login)->open**
-![4](https://user-images.githubusercontent.com/62319020/86528920-d68c0200-bed6-11ea-8b3c-e36bf2d09693.png) 
+![4](https://user-images.githubusercontent.com/62319020/86529790-d8a58f00-bedd-11ea-9e7d-d9eeda71094f.JPG)
 
 5. Tampilannya seperti dibawah ini
-![5](https://user-images.githubusercontent.com/62319020/86528922-d7249880-bed6-11ea-8d37-88b1b545eae0.png) 
+![5](https://user-images.githubusercontent.com/62319020/86529791-d93e2580-bedd-11ea-8d1a-0758a7e1359f.JPG)
 
 6. Kemudian kita membuat database baru  dan diberi nama **sistem_login_db** dan kita buat isinya dengan **firstname, lastname, email, password, date_create, dan date_update** dan save. Seperti gambar dibawah ini.
 ![6](https://user-images.githubusercontent.com/62319020/86528923-d7bd2f00-bed6-11ea-918e-7562e40042d7.png) 
 
 7. Dan kita konfigurasi dibagian **app.php** yang berada di folder **app > Config > App.php** dan isi **public $baseURL = 'http://localhost/sistem-login/public/';** dan **public $indexPage = '';** sesuai gambar tampilan dibawah ini.
-![7](https://user-images.githubusercontent.com/62319020/86528924-d8ee5c00-bed6-11ea-94ce-baf8288e40b5.png) 
+![7](https://user-images.githubusercontent.com/62319020/86529792-d9d6bc00-bedd-11ea-969a-ec170e904959.JPG)
 
 8. Dan dibagian **database.php** dibagian database nya isi nama database yang dibuat.
 ![8](https://user-images.githubusercontent.com/62319020/86528927-da1f8900-bed6-11ea-9678-d3888bb4a678.png) 
  
 9. Selanjutnya file **env** diberi titik didepannya seperti **.env** dan dibagian **CI_ENVIRONMENT = production** diubah menjadi **CI_ENVIRONMENT = development**
-![9](https://user-images.githubusercontent.com/62319020/86528928-dab81f80-bed6-11ea-92df-b9d1a7171c64.png) 
+![9](https://user-images.githubusercontent.com/62319020/86529794-db07e900-bedd-11ea-9f59-153f571dda5b.JPG)
 
 10. Dan  buka folder template yang didownload tadi pindahkan ke dalam folder **sistem-login->public->template**
 ![10](https://user-images.githubusercontent.com/62319020/86528930-dbe94c80-bed6-11ea-87a1-b9acf17c0d7b.png) 
@@ -51,7 +51,7 @@ Tugas tekweb lanjut, kita membuat from login atau sistem login dan validasinya d
 ![17](https://user-images.githubusercontent.com/62319020/86528938-e0156a00-bed6-11ea-937c-9028ad38f637.png) 
 
 18. Selanjutnya buat file di **controllers** dan diberi nama **User.php**
-![18](https://user-images.githubusercontent.com/62319020/86528939-e1469700-bed6-11ea-8f9a-bbd3fd9ceb0b.png) 
+![18](https://user-images.githubusercontent.com/62319020/86529797-dba07f80-bedd-11ea-88c7-ef1ae6f332bf.JPG)
 
 19. Jika sudah kita masuk ke **views->templates->content.php** untuk membuat tampilan panggilan atau dipanggil melalui controller user dan isi seperti gambar dibawah ini. 
 ![19](https://user-images.githubusercontent.com/62319020/86528940-e1469700-bed6-11ea-895c-2fe7023b2370.png) 
@@ -60,16 +60,16 @@ Tugas tekweb lanjut, kita membuat from login atau sistem login dan validasinya d
 ![20](https://user-images.githubusercontent.com/62319020/86528941-e277c400-bed6-11ea-92dd-3c0fc6c5d868.png) 
 
 21. Selanjutnya pilih **file app->Config->User.php** dan dibagian **echo view('templates/wrapper', $data);** yang berfungsi untuk pemanggilan di tampilan.
-![21](https://user-images.githubusercontent.com/62319020/86528942-e3a8f100-bed6-11ea-8da8-d0c6417e9c52.png) 
+![21](https://user-images.githubusercontent.com/62319020/86529798-dc391600-bedd-11ea-9901-2365f8ceed18.JPG)
 
 22. Kemudian kita konfigurasi dibagian folder **app->Config->Routes.php** seperti gambar dibawah ini lalu save.
-![22](https://user-images.githubusercontent.com/62319020/86528944-e4da1e00-bed6-11ea-8508-0f3717c2ce28.png) 
+![22](https://user-images.githubusercontent.com/62319020/86529801-dd6a4300-bedd-11ea-9a07-0942dcb4f11a.JPG)
 
 23. Berikutnya kita menambahkan cssnya. Pada bagian tittle dibawah ini.
-![23](https://user-images.githubusercontent.com/62319020/86528945-e73c7800-bed6-11ea-8c6b-7dcb4ebbfdef.png) 
+![23](https://user-images.githubusercontent.com/62319020/86529803-de02d980-bedd-11ea-8b01-22187b25f4f2.JPG)
  
 24. Dan hapus css librarynya lalu ubah seperti gambar dibawah ini. Dimana fungsinya untuk memanggil template css yang berada di folder templatenya.
-![24](https://user-images.githubusercontent.com/62319020/86528946-e86da500-bed6-11ea-8dd2-5e2b5dfcfa2e.png) 
+![24](https://user-images.githubusercontent.com/62319020/86529804-de9b7000-bedd-11ea-96ab-df1f5b693d6f.JPG)
 
 25. Selanjutnya di run dan masuk ke localhost dan aktifkan xamppnya yg mysql dan apache. Dan masukkan link **http://localhost/sistem-login/public/** di google
 ![25](https://user-images.githubusercontent.com/62319020/86528947-e99ed200-bed6-11ea-931b-f1fab7e764ab.png) 
@@ -93,12 +93,13 @@ Tugas tekweb lanjut, kita membuat from login atau sistem login dan validasinya d
 ![31](https://user-images.githubusercontent.com/62319020/86528954-f02d4980-bed6-11ea-827e-e5e30a15a6ac.png) 
 
 32. Kemudian buat **validasi loginnya** seperti kodingan dibawah ini. Dimana alert digunakan jika password salah atau email tidak terdaftar.
-![32](https://user-images.githubusercontent.com/62319020/86528955-f0c5e000-bed6-11ea-892c-86a32a39682e.png) 
+![32](https://user-images.githubusercontent.com/62319020/86529805-df340680-bedd-11ea-804f-3f5395c3fdd2.JPG)
+![32a](https://user-images.githubusercontent.com/62319020/86529788-d6433500-bedd-11ea-8cff-11c4828ff8bc.JPG)
 
-![32a](https://user-images.githubusercontent.com/62319020/86528956-f1f70d00-bed6-11ea-97c6-cd692368a152.png)
-
-33. Kemudian kita membuat folder baru yang diberi nama **koneksi.php** yang digunakan untuk validasinya seperti kodingan dibawah ini.
+33. Kemudian kita membuat folder baru yang diberi nama koneksi.php yang digunakan untuk validasinya seperti kodingan dibawah ini. Dan kita menambahkan folder baru dengan nama jadi.html dimana folder tersebut mengarahkan kea rah tampilan ketika setelah di klik loginnya.
 ![33](https://user-images.githubusercontent.com/62319020/86528957-f3283a00-bed6-11ea-993f-b48b6b31ec75.png) 
+
+![33a](https://user-images.githubusercontent.com/62319020/86529789-d80cf880-bedd-11ea-8a82-b428cf78c679.JPG)
 
 34. Contohnya kita akan membuat creat new seperti gambar dibawah ini kemudian register
 ![34](https://user-images.githubusercontent.com/62319020/86528958-f3c0d080-bed6-11ea-95d1-cd2f3c2aa596.png) 
