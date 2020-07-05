@@ -93,6 +93,7 @@ Tugas tekweb lanjut, kita membuat from login atau sistem login dan validasinya d
 ![31](https://user-images.githubusercontent.com/62319020/86528954-f02d4980-bed6-11ea-827e-e5e30a15a6ac.png) 
 
 32. Kemudian buat **validasi loginnya** seperti kodingan dibawah ini. Dimana alert digunakan jika password salah atau email tidak terdaftar.
+
 ![32](https://user-images.githubusercontent.com/62319020/86529805-df340680-bedd-11ea-804f-3f5395c3fdd2.JPG)
 ![32a](https://user-images.githubusercontent.com/62319020/86529788-d6433500-bedd-11ea-8cff-11c4828ff8bc.JPG)
 
